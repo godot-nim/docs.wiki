@@ -13,7 +13,7 @@ This will create a dynamic library at `res://addons/extension/lib/extension`.
 >
 > ### 2. setup godot's project files
 >
-> run `godot --editor` to create the project data (**.godot/**).
+> run `godot --editor` at `res://.` to create the project data (**.godot/**).
 >
 > At this point, an error message stating that initialization of the extension has failed will be output. This is a bug, but not a problem. Reloading or closing the project will resolve it.
 
