@@ -12,7 +12,8 @@
 + │       │   └── $projectname # built shared object
 + │       └── src
 + │           ├── $projectname.nim # entry point of the project
-+ │           └── ...
++ │           └── $projectname
++ │               └── ...
   ├── .gitattributes
   ├── .gitignore
   ├── .godot
