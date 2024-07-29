@@ -1,4 +1,4 @@
-### Directory layout
+### Directory layout goal:
 
 ```diff
   project
@@ -19,4 +19,26 @@
   ├── icon.svg
   ├── icon.svg.import
   └── project.godot
+```
+
+```diff
+  # config.nims
++ --app: lib
++ --noMain: on
++ --define: nimPreviewDotLikeOps
+```
+
+```diff
+  # $projectname.nimble
++ bin           = @["extension"]
++ binDir        = "lib"
+
+
+  # Dependencies
+
+  requires "nim >= 2.0.0"
+
++ requires "gdextcore"
++ requires "gdextgen"
++ requires "gdext"
 ```
