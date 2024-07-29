@@ -30,7 +30,6 @@
 
 ```diff
   # $projectname.nimble
-+ bin           = @["extension"]
 + binDir        = "lib"
 
 
