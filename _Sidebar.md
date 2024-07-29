@@ -3,3 +3,4 @@
    1. [Install godot](https://github.com/godot-nim/docs/wiki/Setup#install-godot)
    1. [Install gdext-for-nim libraries](https://github.com/godot-nim/docs/wiki/Setup#install-gdext-for-nim-libraries)
 1. [Run demo projects](https://github.com/godot-nim/docs/wiki/Run-demo-projects)
+1．[Setup project](https://github.com/godot-nim/docs/wiki/Setup-project)
