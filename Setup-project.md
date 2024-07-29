@@ -30,8 +30,8 @@
 
 ```diff
   # $projectname.nimble
-+ binDir        = "lib"
 
++ binDir        = "lib"
 
   # Dependencies
 
