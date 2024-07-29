@@ -5,9 +5,9 @@ Once you have extracted the zip to be cloned, cd to the project you are interest
 
 All demonstrations can be executed in the following three steps.
 
-### 1. run `nimble build` in `project/addons/extension`
+### 1. run `nimble build` in `res://addons/extension`
 
-This will create a dynamic library at `res://lib/`.
+This will create a dynamic library at `res://addons/extension/lib/extension`.
 
 > **( ! ) Required for first time**
 >
