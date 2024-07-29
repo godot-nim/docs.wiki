@@ -11,7 +11,7 @@
 + │       ├── lib
 + │       │   └── $projectname # built shared object
 + │       └── src
-+ │           ├── extension.nim # entry point of the project
++ │           ├── $projectname.nim # entry point of the project
 + │           └── ...
   ├── .gitattributes
   ├── .gitignore
