@@ -41,3 +41,19 @@
 + requires "gdextgen"
 + requires "gdext"
 ```
+
+```ini
+#$projectname.gdextension
+
+[configuration]
+
+entry_symbol = "init_library"
+compatibility_minimum = 4.1
+
+[libraries]
+
+linux.debug.x86_64 = "res://addons/$projectname/lib/$projectname"
+linux.release.x86_64 = "res://addons/$projectname/lib/$projectname"
+windows.debug.x86_64 = "res://addons/$projectname/lib/$projectname"
+windows.release.x86_64 = "res://addons/$projectname/lib/$projectname"
+```
