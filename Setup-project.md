@@ -9,7 +9,7 @@
 + │       ├── $projectname.gdextension
 + │       ├── $projectname.nimble
 + │       ├── lib
-+ │       │   └── $projectname # shared object
++ │       │   └── $projectname # built shared object
 + │       └── src
 + │           ├── extension.nim # entry point of the project
 + │           └── ...
