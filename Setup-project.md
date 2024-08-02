@@ -31,7 +31,8 @@
 
 ```diff
   # $projectname.nimble
-
+  srcDir        = "src"
+  bin           = @["$projectname"]
 + binDir        = "lib"
 
   # Dependencies
