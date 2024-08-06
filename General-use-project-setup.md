@@ -1,3 +1,5 @@
+### Non-addon projects
+
 Forenote: This structure or details may change, though other structures may still be continue to work.
 
 ### quick_template of demo repo as directory layout example:
