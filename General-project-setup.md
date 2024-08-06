@@ -7,7 +7,7 @@ Forenote: This structure or details may change, though other structures may stil
 ```diff
   project root
 + ├── core #this is a workspace
-+ │  ├── bootstrap.nim # init_library. Import code files and register their classes here
++ │  ├── bootstrap.nim # init_library. Imports src files+register their classes. In this dir, compile w/nim c bootstrap
 + │  ├── config.nims # technical settings, --path allows defining source code dir
 + │  ├── main.gdextension # tells Godot library location of each extension. Custom class icons also defined here
 + │  ├── lib # folder added on compile, along with its contents
