@@ -31,7 +31,7 @@ Notes:
   - or at the same level for instance /addons/ may also be used alongside another workspace
 - .gdextension may be auto-generated in the future
   - .gdextension file can have any name...
-    - but you will need to open+close+reopen the Godot editor for it on each rename
+    - but you will need to open+close+reopen the Godot editor for it to properly reload after rename
 - config.nims can also go at root (or in /addons/ etc) to act as default for all extensions below it
   - if doing so, a file like `bootstrapconf.nims` may be used to add extension-specific changes
 - you may register classes in your code _after_ they are defined
