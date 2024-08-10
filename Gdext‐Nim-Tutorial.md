@@ -10,6 +10,8 @@ In this section, you will learn how to develop with Nim, referring to [Your firs
 Pagination is based on the above mentioned document.  
 In addition, this tutorial will minimize the description of features specific to gdext-nim. Please refer to the linked documentation for details of that.
 
+Completed project is in [godot-nim/demo/dodge_the_creeps_2d][2].
+
 **Contents:**
 
 * Setting up the project
@@ -21,3 +23,4 @@ In addition, this tutorial will minimize the description of features specific to
 * Finishing up
 
 [1]: https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html
+[2]: https://github.com/godot-nim/demo/tree/main/dodge_the_creeps_2d
