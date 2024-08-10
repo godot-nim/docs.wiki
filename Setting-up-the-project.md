@@ -15,8 +15,8 @@ gdextwiz build
 godot
 ```
 
-and verify that the project can be built and executed.
+and check that the project can be built and executed.
 
 
 [1]: https://docs.godotengine.org/en/stable/getting_started/first_2d_game/01.project_setup.html
-[2]: https://github.com/godot-nim/docs/wiki/workspace
+[2]: https://github.com/godot-nim/docs/wiki/Using-gdextwiz#workspace
