@@ -1,5 +1,3 @@
-# Setting up the project
-
 Complete [Your first 2D game - Setting up the project][1] first.
 
 ## Setting up Nim workspace
