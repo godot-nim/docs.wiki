@@ -14,7 +14,7 @@ Completed project is in [godot-nim/demo/dodge_the_creeps_2d][2].
 
 **Contents:**
 
-* Setting up the project
+* [Setting up the project][3]
 * Creating the player scene
 * Coding the player
 * Creating the enemy
@@ -24,3 +24,4 @@ Completed project is in [godot-nim/demo/dodge_the_creeps_2d][2].
 
 [1]: https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html
 [2]: https://github.com/godot-nim/demo/tree/main/dodge_the_creeps_2d
+[3]: https://github.com/godot-nim/docs/wiki/Setting-up-the-project
