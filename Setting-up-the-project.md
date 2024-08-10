@@ -8,7 +8,14 @@ Be sure you are in same directory of project.godot on CLI.
 gdextwiz new-workspace nim
 ```
 
-will create [workspace][2].
+will create [workspace][2]. Type
+
+```
+gdextwiz build
+godot
+```
+
+and verify that the project can be built and executed.
 
 
 [1]: https://docs.godotengine.org/en/stable/getting_started/first_2d_game/01.project_setup.html
