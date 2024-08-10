@@ -8,7 +8,27 @@ Be sure you are in same directory of project.godot on CLI.
 gdextwiz new-workspace nim
 ```
 
-will create [workspace][2]. Type
+will create [workspace][2]. 
+
+## Making .gdextension file
+
+Here, please copy-paste the following to res://nim/nim.gdextension
+
+```ini
+[configuration]
+
+entry_symbol = "init_library"
+compatibility_minimum = 4.1
+
+[libraries]
+
+linux = "res://nim/lib/libnim.so"
+windows = "res://nim/lib/libnim.dll"
+```
+
+## Testing the project works
+
+Type
 
 ```
 gdextwiz build
