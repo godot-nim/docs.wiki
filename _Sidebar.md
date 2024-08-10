@@ -1,6 +1,14 @@
 [Home](https://github.com/godot-nim/docs/wiki)
 
-1. [Tutorial](https://github.com/godot-nim/docs/wiki/Gdext%E2%80%90Nim-Tutorial)
+<details>
+  <summary>
+    <a href="https://github.com/godot-nim/docs/wiki/Gdext%E2%80%90Nim-Tutorial">Tutorial</a>
+</summary>
+
+  1. [Setting up the project](https://github.com/godot-nim/docs/wiki/Setting-up-the-project)
+
+</details>
+
 1. Setup
    1. [Setup library](https://github.com/godot-nim/docs/wiki/Setup-library)
    1. [General project setup](https://github.com/godot-nim/docs/wiki/General-project-setup)
