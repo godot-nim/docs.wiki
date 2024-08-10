@@ -26,6 +26,14 @@ linux = "res://nim/lib/libnim.so"
 windows = "res://nim/lib/libnim.dll"
 ```
 
+## Let the project load into the editor
+
+To generate .godot directory, reload the project or run:
+
+```
+godot --editor
+```
+
 ## Testing the project works
 
 Type
