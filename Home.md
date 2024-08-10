@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+Welcome to the godot-nim wiki!
