@@ -14,3 +14,5 @@
    1. [General project setup](https://github.com/godot-nim/docs/wiki/General-project-setup)
    1. [Addon project setup](https://github.com/godot-nim/docs/wiki/Addon-project-setup)
 1. [Run demo projects](https://github.com/godot-nim/docs/wiki/Run-demo-projects)
+1. Document
+   1. [Using gdextwiz](https://github.com/godot-nim/docs/wiki/Using-gdextwiz)
