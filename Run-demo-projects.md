@@ -1,7 +1,7 @@
 Make sure the library is installed according to the [Setup library](https://github.com/godot-nim/docs/wiki/Setup-library).
 
 [Here](https://github.com/godot-nim/demo) is a list of demo projects provided by godot-nim.
-Once you have extracted the zip to be cloned, cd to the project you are interested in.
+Once you have cloned repo or unzipped, cd to the project you are interested in.
 
 All demonstrations can be executed in the following three steps.
 
